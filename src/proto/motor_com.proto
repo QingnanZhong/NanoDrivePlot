@@ -1,0 +1,30 @@
+syntax = "proto3";
+
+package Motor;
+
+message InfoMessage {
+  uint32 timestamp_ms = 1;
+  uint32 id = 2;
+  float position = 3;
+  float velocity = 4;
+  float torque = 5;
+  float phase_a = 6;
+  float phase_b = 7;
+  float phase_c = 8;
+  float current_iq = 9;
+  float current_id = 10;
+  float dc_bus = 11;
+  float temperature = 12;
+  uint32 device_id = 13;
+  bool online = 14;
+}
+
+message Command {
+  uint32 timestamp_ms = 1;
+  uint32 id = 2;
+  float target_position = 3;
+  float target_velocity = 4;
+  float target_torque = 5;
+  bool enable = 6;
+}
+
